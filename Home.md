@@ -4,7 +4,4 @@ These flashcards are to be used with the [Anki application](https://apps.ankiweb
 
 Thank you from the contributors
 
-Ryan Cox
-Joshua Valverde
-
- 
+Ryan Cox & Joshua Valverde
