@@ -2,7 +2,7 @@ Anki notes work best when they are kept succinct, and as such makes them useful 
 
 `What is the mechanism of action of a beta 2 agonist?`
 
-which has a long answer, instead use
+which has a long answer, instead use;
 
 `To which G subunit are beta 2 adrenoceptors coupled?`
 
